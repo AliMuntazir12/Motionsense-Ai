@@ -1,0 +1,14 @@
+{
+    "0": "Walking",
+    "1": "Walking Upstairs",
+    "2": "Walking Downstairs",
+    "3": "Sitting",
+    "4": "Standing",
+    "5": "Lying Down",
+    "6": "Stand to Sit",
+    "7": "Sit to Stand",
+    "8": "Sit to Lie",
+    "9": "Lie to Sit",
+    "10": "Stand to Lie",
+    "11": "Lie to Stand"
+}

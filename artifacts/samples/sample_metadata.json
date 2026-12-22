@@ -1,0 +1,362 @@
+[
+    {
+        "filename": "walking_1.csv",
+        "activity": "Walking",
+        "class_id": 0,
+        "test_index": 1518
+    },
+    {
+        "filename": "walking_2.csv",
+        "activity": "Walking",
+        "class_id": 0,
+        "test_index": 848
+    },
+    {
+        "filename": "walking_3.csv",
+        "activity": "Walking",
+        "class_id": 0,
+        "test_index": 1309
+    },
+    {
+        "filename": "walking_4.csv",
+        "activity": "Walking",
+        "class_id": 0,
+        "test_index": 117
+    },
+    {
+        "filename": "walking_5.csv",
+        "activity": "Walking",
+        "class_id": 0,
+        "test_index": 847
+    },
+    {
+        "filename": "walking_upstairs_1.csv",
+        "activity": "Walking Upstairs",
+        "class_id": 1,
+        "test_index": 1977
+    },
+    {
+        "filename": "walking_upstairs_2.csv",
+        "activity": "Walking Upstairs",
+        "class_id": 1,
+        "test_index": 172
+    },
+    {
+        "filename": "walking_upstairs_3.csv",
+        "activity": "Walking Upstairs",
+        "class_id": 1,
+        "test_index": 1104
+    },
+    {
+        "filename": "walking_upstairs_4.csv",
+        "activity": "Walking Upstairs",
+        "class_id": 1,
+        "test_index": 1560
+    },
+    {
+        "filename": "walking_upstairs_5.csv",
+        "activity": "Walking Upstairs",
+        "class_id": 1,
+        "test_index": 1544
+    },
+    {
+        "filename": "walking_downstairs_1.csv",
+        "activity": "Walking Downstairs",
+        "class_id": 2,
+        "test_index": 1090
+    },
+    {
+        "filename": "walking_downstairs_2.csv",
+        "activity": "Walking Downstairs",
+        "class_id": 2,
+        "test_index": 1740
+    },
+    {
+        "filename": "walking_downstairs_3.csv",
+        "activity": "Walking Downstairs",
+        "class_id": 2,
+        "test_index": 907
+    },
+    {
+        "filename": "walking_downstairs_4.csv",
+        "activity": "Walking Downstairs",
+        "class_id": 2,
+        "test_index": 866
+    },
+    {
+        "filename": "walking_downstairs_5.csv",
+        "activity": "Walking Downstairs",
+        "class_id": 2,
+        "test_index": 342
+    },
+    {
+        "filename": "sitting_1.csv",
+        "activity": "Sitting",
+        "class_id": 3,
+        "test_index": 1017
+    },
+    {
+        "filename": "sitting_2.csv",
+        "activity": "Sitting",
+        "class_id": 3,
+        "test_index": 421
+    },
+    {
+        "filename": "sitting_3.csv",
+        "activity": "Sitting",
+        "class_id": 3,
+        "test_index": 801
+    },
+    {
+        "filename": "sitting_4.csv",
+        "activity": "Sitting",
+        "class_id": 3,
+        "test_index": 798
+    },
+    {
+        "filename": "sitting_5.csv",
+        "activity": "Sitting",
+        "class_id": 3,
+        "test_index": 1602
+    },
+    {
+        "filename": "standing_1.csv",
+        "activity": "Standing",
+        "class_id": 4,
+        "test_index": 355
+    },
+    {
+        "filename": "standing_2.csv",
+        "activity": "Standing",
+        "class_id": 4,
+        "test_index": 1621
+    },
+    {
+        "filename": "standing_3.csv",
+        "activity": "Standing",
+        "class_id": 4,
+        "test_index": 1592
+    },
+    {
+        "filename": "standing_4.csv",
+        "activity": "Standing",
+        "class_id": 4,
+        "test_index": 557
+    },
+    {
+        "filename": "standing_5.csv",
+        "activity": "Standing",
+        "class_id": 4,
+        "test_index": 1208
+    },
+    {
+        "filename": "lying_down_1.csv",
+        "activity": "Lying Down",
+        "class_id": 5,
+        "test_index": 1693
+    },
+    {
+        "filename": "lying_down_2.csv",
+        "activity": "Lying Down",
+        "class_id": 5,
+        "test_index": 1494
+    },
+    {
+        "filename": "lying_down_3.csv",
+        "activity": "Lying Down",
+        "class_id": 5,
+        "test_index": 825
+    },
+    {
+        "filename": "lying_down_4.csv",
+        "activity": "Lying Down",
+        "class_id": 5,
+        "test_index": 1886
+    },
+    {
+        "filename": "lying_down_5.csv",
+        "activity": "Lying Down",
+        "class_id": 5,
+        "test_index": 1290
+    },
+    {
+        "filename": "stand_to_sit_1.csv",
+        "activity": "Stand to Sit",
+        "class_id": 6,
+        "test_index": 11
+    },
+    {
+        "filename": "stand_to_sit_2.csv",
+        "activity": "Stand to Sit",
+        "class_id": 6,
+        "test_index": 719
+    },
+    {
+        "filename": "stand_to_sit_3.csv",
+        "activity": "Stand to Sit",
+        "class_id": 6,
+        "test_index": 948
+    },
+    {
+        "filename": "stand_to_sit_4.csv",
+        "activity": "Stand to Sit",
+        "class_id": 6,
+        "test_index": 1401
+    },
+    {
+        "filename": "stand_to_sit_5.csv",
+        "activity": "Stand to Sit",
+        "class_id": 6,
+        "test_index": 189
+    },
+    {
+        "filename": "sit_to_stand_1.csv",
+        "activity": "Sit to Stand",
+        "class_id": 7,
+        "test_index": 1618
+    },
+    {
+        "filename": "sit_to_stand_2.csv",
+        "activity": "Sit to Stand",
+        "class_id": 7,
+        "test_index": 1824
+    },
+    {
+        "filename": "sit_to_stand_3.csv",
+        "activity": "Sit to Stand",
+        "class_id": 7,
+        "test_index": 556
+    },
+    {
+        "filename": "sit_to_stand_4.csv",
+        "activity": "Sit to Stand",
+        "class_id": 7,
+        "test_index": 741
+    },
+    {
+        "filename": "sit_to_stand_5.csv",
+        "activity": "Sit to Stand",
+        "class_id": 7,
+        "test_index": 1419
+    },
+    {
+        "filename": "sit_to_lie_1.csv",
+        "activity": "Sit to Lie",
+        "class_id": 8,
+        "test_index": 808
+    },
+    {
+        "filename": "sit_to_lie_2.csv",
+        "activity": "Sit to Lie",
+        "class_id": 8,
+        "test_index": 806
+    },
+    {
+        "filename": "sit_to_lie_3.csv",
+        "activity": "Sit to Lie",
+        "class_id": 8,
+        "test_index": 1030
+    },
+    {
+        "filename": "sit_to_lie_4.csv",
+        "activity": "Sit to Lie",
+        "class_id": 8,
+        "test_index": 1478
+    },
+    {
+        "filename": "sit_to_lie_5.csv",
+        "activity": "Sit to Lie",
+        "class_id": 8,
+        "test_index": 253
+    },
+    {
+        "filename": "lie_to_sit_1.csv",
+        "activity": "Lie to Sit",
+        "class_id": 9,
+        "test_index": 1865
+    },
+    {
+        "filename": "lie_to_sit_2.csv",
+        "activity": "Lie to Sit",
+        "class_id": 9,
+        "test_index": 1006
+    },
+    {
+        "filename": "lie_to_sit_3.csv",
+        "activity": "Lie to Sit",
+        "class_id": 9,
+        "test_index": 1657
+    },
+    {
+        "filename": "lie_to_sit_4.csv",
+        "activity": "Lie to Sit",
+        "class_id": 9,
+        "test_index": 237
+    },
+    {
+        "filename": "lie_to_sit_5.csv",
+        "activity": "Lie to Sit",
+        "class_id": 9,
+        "test_index": 583
+    },
+    {
+        "filename": "stand_to_lie_1.csv",
+        "activity": "Stand to Lie",
+        "class_id": 10,
+        "test_index": 1846
+    },
+    {
+        "filename": "stand_to_lie_2.csv",
+        "activity": "Stand to Lie",
+        "class_id": 10,
+        "test_index": 1637
+    },
+    {
+        "filename": "stand_to_lie_3.csv",
+        "activity": "Stand to Lie",
+        "class_id": 10,
+        "test_index": 986
+    },
+    {
+        "filename": "stand_to_lie_4.csv",
+        "activity": "Stand to Lie",
+        "class_id": 10,
+        "test_index": 569
+    },
+    {
+        "filename": "stand_to_lie_5.csv",
+        "activity": "Stand to Lie",
+        "class_id": 10,
+        "test_index": 984
+    },
+    {
+        "filename": "lie_to_stand_1.csv",
+        "activity": "Lie to Stand",
+        "class_id": 11,
+        "test_index": 273
+    },
+    {
+        "filename": "lie_to_stand_2.csv",
+        "activity": "Lie to Stand",
+        "class_id": 11,
+        "test_index": 1294
+    },
+    {
+        "filename": "lie_to_stand_3.csv",
+        "activity": "Lie to Stand",
+        "class_id": 11,
+        "test_index": 447
+    },
+    {
+        "filename": "lie_to_stand_4.csv",
+        "activity": "Lie to Stand",
+        "class_id": 11,
+        "test_index": 90
+    },
+    {
+        "filename": "lie_to_stand_5.csv",
+        "activity": "Lie to Stand",
+        "class_id": 11,
+        "test_index": 1500
+    }
+]

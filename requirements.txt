@@ -1,0 +1,10 @@
+tensorflow==2.22.0
+streamlit
+numpy
+pandas
+plotly
+scikit-learn
+joblib
+matplotlib
+seaborn
+pillow

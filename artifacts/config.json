@@ -1,0 +1,18 @@
+{
+    "project_name": "MotionSense AI",
+    "window_size": 128,
+    "step_size": 64,
+    "n_features": 6,
+    "n_classes": 12,
+    "sampling_rate": 50,
+    "sensor_columns": [
+        "Acc_X",
+        "Acc_Y",
+        "Acc_Z",
+        "Gyro_X",
+        "Gyro_Y",
+        "Gyro_Z"
+    ],
+    "padding": "symmetric_edge",
+    "seed": 42
+}

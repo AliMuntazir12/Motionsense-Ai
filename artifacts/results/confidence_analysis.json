@@ -1,0 +1,20 @@
+[
+    {
+        "model": "LSTM",
+        "total_predictions": 1986,
+        "confident_predictions": 1558,
+        "uncertain_predictions": 428,
+        "coverage": 0.7844914400805639,
+        "confident_accuracy": 0.7901155327342747,
+        "uncertain_accuracy": 0.39953271028037385
+    },
+    {
+        "model": "BiLSTM",
+        "total_predictions": 1986,
+        "confident_predictions": 1753,
+        "uncertain_predictions": 233,
+        "coverage": 0.8826787512588117,
+        "confident_accuracy": 0.8459783228750714,
+        "uncertain_accuracy": 0.3090128755364807
+    }
+]

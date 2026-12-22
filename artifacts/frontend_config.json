@@ -1,0 +1,44 @@
+{
+    "project_name": "MotionSense AI",
+    "project_description": "Human Activity and Postural Transition Recognition using Deep Learning",
+    "algorithms": [
+        "LSTM",
+        "BiLSTM"
+    ],
+    "dataset": "Smartphone-Based Recognition of Human Activities and Postural Transitions",
+    "participants": 30,
+    "experiments": 61,
+    "total_windows": 12122,
+    "training_samples": 8417,
+    "validation_samples": 1719,
+    "testing_samples": 1986,
+    "window_size": 128,
+    "step_size": 64,
+    "sampling_rate": 50,
+    "sensor_columns": [
+        "Acc_X",
+        "Acc_Y",
+        "Acc_Z",
+        "Gyro_X",
+        "Gyro_Y",
+        "Gyro_Z"
+    ],
+    "class_names": [
+        "Walking",
+        "Walking Upstairs",
+        "Walking Downstairs",
+        "Sitting",
+        "Standing",
+        "Lying Down",
+        "Stand to Sit",
+        "Sit to Stand",
+        "Sit to Lie",
+        "Lie to Sit",
+        "Stand to Lie",
+        "Lie to Stand"
+    ],
+    "confidence_threshold": 0.7,
+    "confidence_threshold_calibrated": false,
+    "padding": "symmetric_edge",
+    "tensorflow_version": "2.22.0"
+}
